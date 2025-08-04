@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #DE5D83;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    
+    nav {
+      background-color: #FF69B4;
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #E75480;
+      text-shadow: 0 0 5px #fff;
+    }
+
+    header {
+      background-color: #F4C2C2;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    main {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .album-pictures {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .album-pictures figure {
+      width: 200px;
+      text-align: center;
+    }
+
+    .album-pictures img {
+      width: 100%;
+      height: auto;
+    }
+
+    .album-pictures figcaption {
+      margin-top: 8px;
+      font-weight: bold;
+    }
+
+    .info {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .info h2 {
+      color: #7b68ee;
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #eee;
+      font-size: 14px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav a {
+        margin: 10px 0;
+      }
+
+      .album-pictures {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .album-pictures figure {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#album">Album</a>
+  <a href="#performance">Performance</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>All about Gee</h1>
+</header>
+
+<main>
+  
+  <section id="about" class="info">
+    <h2>About Me</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+      <div style="flex: 1; min-width: 250px;">
+        <img src="pic.jpeg" alt="GJ Margue C. Villaruz">
+      </div>
+      <div style="flex: 2; min-width: 250px;">
+        <p><strong>Full Name:</strong> GJ Margue Crisostomo Villaruz</p>
+        <p><strong>Age:</strong> 17 years old</p>
+        <p><strong>Birthday:</strong> December 05, 2007</p>
+        <p><strong>Location:</strong> Salinas 1, Bacoor, Cavite</p>
+        <p><strong>Fav Color:</strong> Pink, any shades of pink</p>
+        <p><strong>Fav Dish:</strong> Sinigang</p>
+        <p><strong>Fav Ice Cream Flavor:</strong> Chocolate, cookies and cream, vanilla</p>
+        <p><strong>Random Fact About Me:</strong> I know how to read Hangul (Korean alphabet)</p>
+        <p><strong>Fav Things to Do:</strong> Dancing and Sleeping</p>
+        <p><strong>Fav Subject:</strong> Araling Panlipunan, I love Philippine History</p>
+        <p><strong>Fav Flower:</strong> Tulip, any color</p>
+        <p><strong>Fav OPM Bands:</strong> Ben and Ben, Cup of Joe, IV of Spades</p>
+        <p><strong>Fav International Singers:</strong> Taylor Swift, NIKI, One Direction, Katseye, Enhypen</p>
+      </div>
+    </div>
+
+    <h2>Family</h2>
+    <p><strong>Mother's Name:</strong> Mary Ann H. Crisostomo</p>
+    <p><strong>Father's Name:</strong> Jaime Villaruz</p>
+
+    <h2>Education</h2>
+    <p><strong>Preschool to Grade 3:</strong> Mabolo Elementary School</p>
+    <p><strong>Grade 4 to 8:</strong> Mary Calkins School</p>
+    <p><strong>Grade 9 to 10:</strong> Holy Redeemer School of Ciudad Nuevo, Naic, Cavite</p>
+    <p><strong>Grade 11 to 12:</strong> Gov. Juanito Reyes Remulla Senior High School</p>
+  </section>
+  
+  <section id="achievements" class="info">
+    <h2>Achievements</h2>
+    <p>• Grade 7 With Honor (2020-2021)</p>
+    <p>• Grade 8 With Honor (2021-2022)</p>
+    <p>• Grade 9 With Honor (2022-2023)</p>
+    <p>• Best in MAPEH</p>
+    <p>• Best in ESP</p>
+    <p>• Grade 10 With Honor (2023-2024)</p>
+    <p>• Grade 11 With Honor (2024-2025)</p>
+  </section>
+
+  
+  <section id="album" class="info">
+    <h2>My Album</h2>
+    <div class="album-pictures">
+      <figure><img src="pic7.jpeg" alt="Family Photo"><figcaption>Family Picture</figcaption></figure>
+      <figure><img src="pic11.jpg" alt="Circle of Friends"><figcaption>Grade 10 Fam</figcaption></figure>
+      <figure><img src="pic9.jpg" alt="Me and my Mom"><figcaption>Me and my mom</figcaption></figure>
+      <figure><img src="pic10.jpg" alt="Family Photo"><figcaption>Family Picture</figcaption></figure>
+      <figure><img src="pic4.jpeg" alt="Grade 10 Field Trip"><figcaption>Grade 10 Field Trip</figcaption></figure>
+      <figure><img src="pic2.jpeg" alt="Elem Friends"><figcaption>Elem Friends</figcaption></figure>
+      <figure><img src="pic3.jpeg" alt="Elem Friends"><figcaption>Elem Friends</figcaption></figure>
+      <figure><img src="pic8.jpg" alt="Senior High Friends"><figcaption>Senior High Friends</figcaption></figure>
+      <figure><img src="pic5.jpeg" alt="Junior High Best Friend"><figcaption>Junior High Best Friend</figcaption></figure>
+      <figure><img src="pic6.jpeg" alt="Grade 9-10 Friends"><figcaption>Tres Marias</figcaption></figure>
+      <figure><img src="intams.webp" alt="Intrams"><figcaption>Intrams</figcaption></figure>
+      <figure><img src="intrams2.jpeg" alt="Day 1 Intrams"><figcaption>Day 1 Intrams</figcaption></figure>
+      <figure><img src="fieldtrip.jpg" alt="Luneta Park"><figcaption>Field Trip at Luneta Park</figcaption></figure>
+      <figure><img src="fieldtrip 2.jpg" alt="Arroceros Park"><figcaption>Field Trip at Arroceros Park</figcaption></figure>
+      <figure><img src="fieldtrip3.jpg" alt="Arroceros Park"><figcaption>Field Trip at Arroceros Park</figcaption></figure>
+    </div>
+  </section>
+
+  
+  <section id="performance" class="info">
+  <h2>Performance Task</h2>
+  <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 1"><strong>Performance Task 1</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 2"><strong>Performance Task 2</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 3"><strong>Performance Task 3</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 4"><strong>Performance Task 4</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 5"><strong>Performance Task 5</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 6"><strong>Performance Task 6</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 7"><strong>Performance Task 7</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 8"><strong>Performance Task 8</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 9"><strong>Performance Task 9</strong></a>
+    </div>
+    <div style="flex: 1 1 200px; border: 2px solid #ccc; padding: 15px; border-radius: 10px; background-color: #f9f9f9; text-align: center;">
+      <a href="Performance Task 10"><strong>Performance Task 10</strong></a>
+    </div>
+  </div>
+</section>
+  <section id="contact" class="info">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:gjjane788@gmail.com">gjjane788@gmail.com</a></p>
+    <p><strong>Facebook:</strong> <a href="https://facebook.com" target="_blank">GJ Margue</a></p>
+    <p><strong>Instagram:</strong> <a href="https://instagram.com/gj.margue" target="_blank">@gj.margue</a></p>
+    <p><strong>Phone:</strong> <a href="tel:09670571855">09670571855</a></p>
+  </section>
+
+  <footer>
+    GJ Margue C. Villaruz 12-Cooper
+  </footer>
+</main>
+
+</body>
+</html>
